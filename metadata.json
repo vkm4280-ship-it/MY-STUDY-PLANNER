@@ -1,0 +1,6 @@
+{
+  "name": "ClearLedger — Personal Expense Tracker",
+  "description": "A clean, responsive personal expense tracker with category totals, search and filtering, editing, confirmation-protected deletion, and local browser persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
